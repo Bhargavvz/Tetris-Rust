@@ -1,0 +1,20 @@
+[package]
+name = "tetris"
+version = "1.0.0"
+edition = "2021"
+authors = ["Tetris Developer"]
+description = "A pixel-perfect, arcade-authentic Tetris experience running entirely within a terminal"
+license = "MIT"
+readme = "README.md"
+keywords = ["tetris", "game", "terminal", "arcade"]
+categories = ["games"]
+
+[dependencies]
+crossterm = "0.27"
+rand = "0.8"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
